@@ -10,9 +10,7 @@
 
 ### 環境構築
 ```
-wsl --install AlmaLinux-10 --name AlmaLinux-10-Docker --no-launch
-wsl -u root -d AlmaLinux-10-Docker -- ./setup.sh
-wsl -t AlmaLinux-10-Docker
+$n="AlmaLinux-10-Docker"; wsl --install AlmaLinux-10 --name $n --no-launch; wsl -u root -d $n -- ./setup.sh; wsl -t $n
 ```
 
 ### 起動
